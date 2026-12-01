@@ -3,6 +3,7 @@ export const environment = {
   pedidosUrl: 'https://owpdy1tbaj.execute-api.us-east-1.amazonaws.com/Deploy1_Ev/api/pedidos',
   usuariosUrl: 'https://owpdy1tbaj.execute-api.us-east-1.amazonaws.com/Deploy1_Ev/api/usuarios',
   rabbitAdminUrl: 'https://owpdy1tbaj.execute-api.us-east-1.amazonaws.com/Deploy1_Ev/api/rabbitmq',
+  kafkaAdminUrl: 'https://owpdy1tbaj.execute-api.us-east-1.amazonaws.com/Deploy1_Ev/api/kafka',
   cognito: {
     userPoolId: 'us-east-1_oTG1RQi5f',
     userPoolClientId: 'sdeamtb3pnutncs1kql17mtq',

@@ -49,5 +49,7 @@ Thumbs.db
 !.env.example
 *.log
 *.pem
+*.ppk
+credentials.txt
 cliente-*.json
 /src/environments/*.before-*
